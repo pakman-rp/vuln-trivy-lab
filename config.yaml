@@ -1,0 +1,12 @@
+server:
+  port: 80
+  debug: true
+
+security:
+  allow_root_login: true
+  disable_https: true
+
+database:
+  host: localhost
+  user: root
+  password: root
